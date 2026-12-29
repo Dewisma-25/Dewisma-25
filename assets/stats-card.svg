@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="970" height="170" viewBox="0 0 970 170" shape-rendering="crispEdges">
 <rect width="970" height="170" fill="#1A1C2C"/>
-<rect x="468" y="144" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="468" y="132" width="6" height="6" fill="#00E436" opacity="0.85"/>
-<rect x="198" y="48" width="6" height="6" fill="#00E436" opacity="0.85"/>
-<rect x="492" y="48" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="462" y="78" width="6" height="6" fill="#FFEC27" opacity="0.85"/>
-<rect x="96" y="138" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="612" y="102" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="672" y="42" width="6" height="6" fill="#00E436" opacity="0.85"/>
-<rect x="18" y="138" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="66" y="12" width="6" height="6" fill="#FFEC27" opacity="0.85"/>
-<rect x="906" y="66" width="6" height="6" fill="#00E436" opacity="0.85"/>
-<rect x="36" y="120" width="6" height="6" fill="#F4F4F4" opacity="0.85"/>
-<rect x="456" y="156" width="6" height="6" fill="#FFEC27" opacity="0.85"/>
-<rect x="534" y="60" width="6" height="6" fill="#F4F4F4" opacity="0.85"/>
-<rect x="516" y="6" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="474" y="72" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="570" y="24" width="6" height="6" fill="#F4F4F4" opacity="0.85"/>
-<rect x="324" y="60" width="6" height="6" fill="#00E436" opacity="0.85"/>
-<rect x="300" y="12" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="582" y="30" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="114" y="78" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="72" y="6" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="222" y="54" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
-<rect x="486" y="102" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="432" y="24" width="6" height="6" fill="#00E436" opacity="0.85"/>
-<rect x="648" y="54" width="6" height="6" fill="#F4F4F4" opacity="0.85"/>
-<rect x="348" y="24" width="6" height="6" fill="#F4F4F4" opacity="0.85"/>
-<rect x="342" y="6" width="6" height="6" fill="#FF004D" opacity="0.85"/>
-<rect x="780" y="36" width="6" height="6" fill="#FFEC27" opacity="0.85"/>
-<rect x="258" y="30" width="6" height="6" fill="#73EFF7" opacity="0.85"/>
+<rect x="468" y="144" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.5s" begin="2.57s" repeatCount="indefinite"/></rect>
+<rect x="198" y="48" width="6" height="6" fill="#00E436" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.55s" begin="1.84s" repeatCount="indefinite"/></rect>
+<rect x="192" y="30" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.21s" begin="0.27s" repeatCount="indefinite"/></rect>
+<rect x="834" y="12" width="6" height="6" fill="#00E436" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.56s" begin="2.89s" repeatCount="indefinite"/></rect>
+<rect x="672" y="42" width="6" height="6" fill="#00E436" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="1.63s" begin="1.59s" repeatCount="indefinite"/></rect>
+<rect x="66" y="12" width="6" height="6" fill="#FFEC27" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.36s" begin="1.8s" repeatCount="indefinite"/></rect>
+<rect x="798" y="120" width="6" height="6" fill="#F4F4F4" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.48s" begin="2.53s" repeatCount="indefinite"/></rect>
+<rect x="534" y="60" width="6" height="6" fill="#F4F4F4" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.6s" begin="1.99s" repeatCount="indefinite"/></rect>
+<rect x="474" y="72" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.6s" begin="2.99s" repeatCount="indefinite"/></rect>
+<rect x="864" y="24" width="6" height="6" fill="#F4F4F4" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.23s" begin="0.69s" repeatCount="indefinite"/></rect>
+<rect x="300" y="12" width="6" height="6" fill="#73EFF7" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.73s" begin="0.32s" repeatCount="indefinite"/></rect>
+<rect x="114" y="78" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="1.73s" begin="0.05s" repeatCount="indefinite"/></rect>
+<rect x="702" y="6" width="6" height="6" fill="#FFEC27" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.02s" begin="2.73s" repeatCount="indefinite"/></rect>
+<rect x="486" y="102" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.44s" begin="1.7s" repeatCount="indefinite"/></rect>
+<rect x="204" y="72" width="6" height="6" fill="#F4F4F4" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="1.77s" begin="1.0s" repeatCount="indefinite"/></rect>
+<rect x="420" y="36" width="6" height="6" fill="#FFEC27" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.09s" begin="0.3s" repeatCount="indefinite"/></rect>
+<rect x="66" y="120" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="1.96s" begin="1.68s" repeatCount="indefinite"/></rect>
+<rect x="462" y="132" width="6" height="6" fill="#FFEC27" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.57s" begin="2.31s" repeatCount="indefinite"/></rect>
+<rect x="432" y="102" width="6" height="6" fill="#73EFF7" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.39s" begin="2.97s" repeatCount="indefinite"/></rect>
+<rect x="6" y="72" width="6" height="6" fill="#00E436" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.21s" begin="2.65s" repeatCount="indefinite"/></rect>
+<rect x="216" y="48" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.59s" begin="1.81s" repeatCount="indefinite"/></rect>
+<rect x="594" y="30" width="6" height="6" fill="#73EFF7" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.58s" begin="0.64s" repeatCount="indefinite"/></rect>
+<rect x="270" y="6" width="6" height="6" fill="#00E436" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.26s" begin="0.89s" repeatCount="indefinite"/></rect>
+<rect x="78" y="24" width="6" height="6" fill="#73EFF7" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.02s" begin="1.91s" repeatCount="indefinite"/></rect>
+<rect x="18" y="96" width="6" height="6" fill="#F4F4F4" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.84s" begin="0.38s" repeatCount="indefinite"/></rect>
+<rect x="606" y="126" width="6" height="6" fill="#00E436" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="1.87s" begin="1.16s" repeatCount="indefinite"/></rect>
+<rect x="648" y="42" width="6" height="6" fill="#F4F4F4" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.42s" begin="2.45s" repeatCount="indefinite"/></rect>
+<rect x="258" y="54" width="6" height="6" fill="#FFEC27" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.08s" begin="2.82s" repeatCount="indefinite"/></rect>
+<rect x="204" y="102" width="6" height="6" fill="#FF004D" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.81s" begin="1.26s" repeatCount="indefinite"/></rect>
+<rect x="108" y="30" width="6" height="6" fill="#73EFF7" opacity="0.85"><animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.62s" begin="0.77s" repeatCount="indefinite"/></rect>
 <rect x="40" y="26" width="3" height="3" fill="#FFEC27"/>
 <rect x="43" y="26" width="3" height="3" fill="#FFEC27"/>
 <rect x="46" y="26" width="3" height="3" fill="#FFEC27"/>

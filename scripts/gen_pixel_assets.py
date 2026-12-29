@@ -97,8 +97,10 @@ def pixel_border(w, h, block, colors):
             idx += 1
     return out
 
-def stars(w, h, n, seed, block=6):
-    """Bintang pixel acak (deterministik)."""
+def stars(w, h, n, seed, block=6, twinkle=True):
+    """Bintang pixel acak (deterministik).
+    twinkle=True -> tiap bintang berkedip (SMIL animate opacity, durasi/delay acak)
+    supaya banner kelap-kelip saat dirender GitHub (SMIL jalan di konteks <img>)."""
     random.seed(seed)
     out = []
     palette = [CYAN, YELLOW, WHITE, PINK, GREEN]
@@ -106,7 +108,16 @@ def stars(w, h, n, seed, block=6):
         x = random.randrange(block, w - block * 2) // block * block
         y = random.randrange(block, h - block * 2) // block * block
         c = random.choice(palette)
-        out.append(f'<rect x="{x}" y="{y}" width="{block}" height="{block}" fill="{c}" opacity="0.85"/>')
+        if twinkle:
+            dur = round(random.uniform(1.6, 3.6), 2)
+            delay = round(random.uniform(0, 3), 2)
+            out.append(
+                f'<rect x="{x}" y="{y}" width="{block}" height="{block}" fill="{c}" opacity="0.85">'
+                f'<animate attributeName="opacity" values="0.12;0.95;0.12" dur="{dur}s" '
+                f'begin="{delay}s" repeatCount="indefinite"/></rect>'
+            )
+        else:
+            out.append(f'<rect x="{x}" y="{y}" width="{block}" height="{block}" fill="{c}" opacity="0.85"/>')
     return out
 
 def git_graph(y, w, block=14):
