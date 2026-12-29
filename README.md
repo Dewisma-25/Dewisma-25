@@ -1,17 +1,17 @@
- <!--
-  DEWISMA-25 | GitHub Profile README
-  Theme: Ancient × Pixel × Modern Developer
+<!--
+ DEWISMA-25 | GitHub Profile README
+ Theme: Colorful Pixelated — "new days new commits"
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:26351F,50:526B38,100:A8C96B&height=190&section=header&text=DEWISMA-25&fontSize=48&fontColor=F4F4E9&fontAlignY=38&desc=Programmer%20that%20promised%20from%204000%20years%20ago&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="assets/banner-header.svg" alt="DEWISMA-25 pixel banner — new days new commits" width="100%" />
 
-### Ancient knowledge. Modern technology.
+### New days. New commits.
 
-*Somewhere between ancient promises and modern commits.*
+*One day, one commit at a time.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dewisma--25-26351F?style=flat-square\&logo=github\&logoColor=white)](https://github.com/Dewisma-25)
+[![GitHub](https://img.shields.io/badge/GitHub-Dewisma--25-FF004D?style=flat-square&logo=github&logoColor=white)](https://github.com/Dewisma-25)
 
 </div>
 
@@ -23,8 +23,8 @@
 name: Dewisma
 username: Dewisma-25
 role: Developer
-origin: 4000 years ago
-current_era: Still debugging
+origin: pixels & code
+current_era: New day, new commit
 ```
 
 Hey! I'm **Dewisma**, a developer interested in building web applications, backend systems, and software solutions.
@@ -38,7 +38,7 @@ I enjoy understanding how things work behind the scenes, designing database stru
 * Learning new technologies through hands-on projects.
 * Occasionally wondering why the code worked yesterday.
 
-> "A promise made 4000 years ago. Still committing to it."
+> "New days. New commits."
 
 ## `02` — Tech Arsenal
 
@@ -47,19 +47,19 @@ Technologies and tools I've worked with or am currently exploring.
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,js,html,css,mysql" />
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,mysql" alt="PHP, JavaScript, HTML, CSS, MySQL" />
 </p>
 
 ### Frameworks & Libraries
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=laravel,tailwind,bootstrap" alt="Laravel, Tailwind CSS, Bootstrap" />
 </p>
 
 ### Tools & Environment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,windows" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,windows" alt="Git, GitHub, VS Code, Figma, Windows" />
 </p>
 
 ### Currently Exploring
@@ -68,7 +68,9 @@ Technologies and tools I've worked with or am currently exploring.
 
 ## `03` — Current Expedition
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Barbershop
 
@@ -123,7 +125,7 @@ More experiments, learning projects, and Websites are being developed.
 </tr>
 </table>
 
-## `05` — The Developer Journey
+## `04` — The Developer Journey
 
 ```text
        THE BEGINNING
@@ -142,19 +144,16 @@ More experiments, learning projects, and Websites are being developed.
       BUILDING SYSTEMS
 ```
 
-**From writing simple COde to building complete Websites.**
+**From writing simple code to building complete Websites.**
 
 Still learning. Still experimenting. Still building.
 
-## `06` — GitHub Chronicles
+## `05` — GitHub Chronicles
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Dewisma-25&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8C96B&icon_color=A8C96B&text_color=C9D1D9&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dewisma-25&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8C96B&text_color=C9D1D9&langs_count=8" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Dewisma-25&hide_border=true&background=0D1117&ring=A8C96B&fire=C5DF83&currStreakLabel=A8C96B&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+<img src="assets/stats-card.svg" alt="Profile stats: 4 repos, top langs Blade/PHP" width="100%" />
+<img width="90%" src="https://streak-stats.demolab.com?user=Dewisma-25&hide_border=true&background=1A1C2C&ring=29ADFF&fire=FFA300&currStreakLabel=73EFF7&sideLabels=94B0C2&currStreakNum=FFEC27&sideNums=F4F4F4&dates=94B0C2" alt="GitHub streak" />
 
 </div>
 
@@ -176,19 +175,18 @@ Still learning. Still experimenting. Still building.
   </picture>
 </p>
 
-
-## `07` — A Final Note
+## `06` — A Final Note
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=26351F&height=3" width="100%" />
+<img src="assets/divider.svg" alt="pixel divider" width="100%" />
 
-### The ancient promise remains.
+### The next commit awaits.
 
-*Code is just another way of building something that outlives its creator.*
+*Every commit is a small promise to keep building.*
 
 **Keep building. Keep learning. Keep committing.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:26351F,50:526B38,100:A8C96B&height=100&section=footer" width="100%" />
+<img src="assets/banner-footer.svg" alt="new days new commits pixel footer" width="100%" />
 
 </div>
